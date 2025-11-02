@@ -1,0 +1,9 @@
+{
+  "results": [
+    {"alternatives": [{"content": "Hello"}], "start_time": 0.5, "end_time": 1.0, "type": "word"},
+    {"alternatives": [{"content": "world"}], "start_time": 1.1, "end_time": 1.5, "type": "word"},
+    {"alternatives": [{"content": "this"}], "start_time": 1.6, "end_time": 2.0, "type": "word"},
+    {"alternatives": [{"content": "is"}], "start_time": 2.1, "end_time": 2.4, "type": "word"},
+    {"alternatives": [{"content": "test"}], "start_time": 2.5, "end_time": 3.0, "type": "word"}
+  ]
+}

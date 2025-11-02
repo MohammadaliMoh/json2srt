@@ -1,0 +1,15 @@
+{
+  "name": "subtitle-converter-wizard",
+  "version": "1.0.0",
+  "description": "CLI wizard service that converts JSON transcripts to SRT subtitle files",
+  "main": "wizard.js",
+  "scripts": {
+    "start": "node wizard.js"
+  },
+  "keywords": ["subtitle", "converter", "json", "srt", "transcript", "wizard"],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "results": [
+    {"alternatives": [{"content": "Ground"}], "start_time": 1.2, "end_time": 1.96, "type": "word"},
+    {"alternatives": [{"content": "control"}], "start_time": 1.96, "end_time": 2.88, "type": "word"},
+    {"alternatives": [{"content": "to"}], "start_time": 3.08, "end_time": 3.32, "type": "word"}
+  ]
+}
